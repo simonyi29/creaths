@@ -1,0 +1,27 @@
+{
+  "name": "galaxy-express-scene01",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "still": "remotion still src/index.ts Scene01DeepSpaceVisitor stills/scene01_frame120.png --frame=120",
+    "still:3d": "remotion still src/index.ts Scene01DeepSpace3DPrevis stills/scene01_3d_previs_frame120.png --frame=120",
+    "still:three": "remotion still src/index.ts Scene01DeepSpaceThreePrevis stills/scene01_three_previs_frame120.png --frame=120",
+    "check:scene01": "node scripts/check-scene01-ai-video.cjs",
+    "render": "remotion render src/index.ts Scene01DeepSpaceVisitor renders/scene01_deep_space_visitor.mp4",
+    "render:3d": "remotion render src/index.ts Scene01DeepSpace3DPrevis renders/scene01_deep_space_3d_previs.mp4",
+    "render:three": "remotion render src/index.ts Scene01DeepSpaceThreePrevis renders/scene01_deep_space_three_previs.mp4"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.6.1",
+    "@remotion/cli": "4.0.469",
+    "@remotion/three": "4.0.469",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "4.0.469",
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "typescript": "^5.9.3"
+  }
+}

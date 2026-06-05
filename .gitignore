@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Package manager caches
+.npm-cache/
+
+# Build and render outputs
+dist/
+build/
+coverage/
+renders/
+video_output/
+scene01_remotion/.tmp-motion-check/
+scene01_remotion/stills/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local environment
+.env
+.env.*
+!.env.example
+.superpowers/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
